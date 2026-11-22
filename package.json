@@ -1,6 +1,7 @@
 {
   "name": "vstarcam-eye4-viewer",
   "version": "1.0.0",
+  "private": true,
   "license": "MIT",
   "author": "Sefinek <contact@sefinek.net> (https://sefinek.net)",
   "type": "commonjs",
