@@ -3,7 +3,7 @@ process.loadEnvFile();
 const express = require('express');
 const fs = require('fs');
 const path = require('path');
-const morgan = require('./middlewares/morgan');
+const morgan = require('./middleware/morgan');
 
 const app = express();
 app.use(morgan);
