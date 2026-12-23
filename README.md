@@ -30,7 +30,7 @@ I wrote this for myself because the camera itself is honestly not bad, but the *
 
 
 ## Requirements
-- Node.js 20.6+ [[Windows](https://nodejs.org/en/download/current) | [Linux](https://gist.github.com/sefinek/fb50041a5f456321d58104bbf3f6e649)]
+- Node.js 22.13+ [[Windows](https://nodejs.org/en/download/current) | [Linux](https://gist.github.com/sefinek/fb50041a5f456321d58104bbf3f6e649)]
 - SD card from a Vstarcam / Eye4 camera connected to your computer
 
 
